@@ -199,3 +199,6 @@ WHERE Order_Status_Clean = 'Pending';
 
 SELECT *
 FROM cleaned_retail_sales;
+
+SELECT Transaction_ID
+FROM cleaned_retail_sales;
