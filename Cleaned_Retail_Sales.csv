@@ -1,0 +1,251 @@
+Transaction_ID,Customer_Name,Email,Transaction_Date_Clean,City,Product,Correct_Category,Quantity,Unit_Price,Purchase_Amount,Payment_Method,Order_Status_Clean,Email_Validation,Expected_Purchase_Amount,Amount_Difference,Amount_Status
+TXN10001,Kofi Mensah,kofi.mensah95@outlook.com,12/07/2025,Accra,Printer,Office Supplies,1,GHS 45.00,GHS 41.55,Mobile Money,Cancelled,Valid Format,GHS 45.00,-GHS 3.45,Underpaid
+TXN10002,Yaw Johnson,yaw.johnson55@outlook.com,24/01/2025,Kumasi,Mouse,Accessories,3,"GHS 4,200.00","GHS 12,173.24",Card,Pending,Valid Format,"GHS 12,600.00",-GHS 426.76,Underpaid
+TXN10003,Akosua Mensah,akosua.mensah85@yahoo.com,24/01/2025,Accra,Usb Cable,Accessories,3,GHS 120.00,GHS 357.32,Bank Transfer,Pending,Valid Format,GHS 360.00,-GHS 2.68,Underpaid
+TXN10004,Adwoa Wilson,adwoa.wilson82@yahoo.com,02/02/2024,Tamale,Tablet,Electronics,1,GHS 250.00,GHS 282.07,Bank Transfer,Pending,Valid Format,GHS 250.00,GHS 32.07,Overpaid
+TXN10005,Kojo Johnson,kojo.johnson72@outlook.com,21/05/2024,East Legon,Mouse,Accessories,1,GHS 75.00,GHS 70.37,Mobile Money,Pending,Valid Format,GHS 75.00,-GHS 4.63,Underpaid
+TXN10006,Ama Smith,ama.smith93@gmail.com,24/04/2024,Tema,Smartphone,Electronics,4,GHS 45.00,GHS 204.92,Bank Transfer,Pending,Valid Format,GHS 180.00,GHS 24.92,Overpaid
+TXN10007,Yaw Acheampong,yaw.acheampong68@gmail.com,10/11/2024,Kumasi,Headphones,Accessories,5,GHS 75.00,GHS 345.53,Cash,Cancelled,Valid Format,GHS 375.00,-GHS 29.47,Underpaid
+TXN10008,Esther Addo,esther.addo28@yahoo.com,13/06/2025,Tema,Smartphone,Electronics,2,GHS 75.00,GHS 147.68,Bank Transfer,Completed,Valid Format,GHS 150.00,-GHS 2.32,Underpaid
+TXN10009,Michael Owusu,michael.owusu66@yahoo.com,07/08/2025,Tamale,Tablet,Electronics,4,GHS 900.00,"GHS 3,411.37",Card,Completed,Valid Format,"GHS 3,600.00",-GHS 188.63,Underpaid
+TXN10010,Michael Brown,michael.brown14@yahoo.com,18/04/2025,Accra,Laptop,Electronics,1,"GHS 1,200.00","GHS 1,322.41",Bank Transfer,Pending,Valid Format,"GHS 1,200.00",GHS 122.41,Overpaid
+TXN10011,Mary Asante,,04/10/2025,Accra,Printer,Office Supplies,5,"GHS 1,200.00","GHS 5,632.20",Mobile Money,Completed,Missing,"GHS 6,000.00",-GHS 367.80,Underpaid
+TXN10012,Samuel Wilson,samuel.wilson68@yahoo.com,10/03/2024,East Legon,Usb Cable,Accessories,5,GHS 250.00,"GHS 1,305.91",Bank Transfer,Completed,Valid Format,"GHS 1,250.00",GHS 55.91,Overpaid
+TXN10013,Kojo Agyeman,kojo.agyeman51@yahoo.com,15/03/2024,Tema,Smartphone,Electronics,5,GHS 75.00,GHS 344.37,Mobile Money,Pending,Valid Format,GHS 375.00,-GHS 30.63,Underpaid
+TXN10014,Linda Johnson,linda.johnson39@gmail.com,17/05/2024,Tamale,Monitor,Electronics,1,"GHS 2,500.00","GHS 2,347.15",Mobile Money,Completed,Valid Format,"GHS 2,500.00",-GHS 152.85,Underpaid
+TXN10015,Adwoa Mensah,adwoa.mensah1@outlook.com,18/07/2025,Tamale,Headphones,Accessories,1,GHS 75.00,GHS 85.22,Mobile Money,Cancelled,Valid Format,GHS 75.00,GHS 10.22,Overpaid
+TXN10016,Kwame Wilson,kwame.wilson46@yahoo.com,20/02/2025,Accra,Keyboard,Accessories,2,GHS 120.00,GHS 274.57,Bank Transfer,Cancelled,Valid Format,GHS 240.00,GHS 34.57,Overpaid
+TXN10017,Kofi Addo,kofi.addo5@example.com,,Cape Coast,Printer,Office Supplies,2,GHS 900.00,"GHS 1,767.72",Card,Completed,Example Email,"GHS 1,800.00",-GHS 32.28,Underpaid
+TXN10018,Adwoa Boateng,adwoa.boateng75@outlook.com,22/03/2025,,Printer,Office Supplies,1,GHS 900.00,"GHS 1,012.39",Bank Transfer,Cancelled,Valid Format,GHS 900.00,GHS 112.39,Overpaid
+TXN10019,Michael Darko,michael.darko41@gmail.com,16/02/2025,Tema,Monitor,Electronics,2,GHS 900.00,"GHS 1,919.22",Mobile Money,Cancelled,Valid Format,"GHS 1,800.00",GHS 119.22,Overpaid
+TXN10020,Grace Brown,grace.brown75@outlook.com,22/06/2024,Takoradi,Headphones,Accessories,5,GHS 650.00,"GHS 3,000.88",Bank Transfer,Pending,Valid Format,"GHS 3,250.00",-GHS 249.12,Underpaid
+TXN10021,Akosua Appiah,akosua.appiah54@yahoo.com,06/01/2024,Kumasi,Smartphone,Electronics,2,GHS 120.00,GHS 264.25,Bank Transfer,Completed,Valid Format,GHS 240.00,GHS 24.25,Overpaid
+TXN10022,Linda Darko,linda.darko41@example.com,15/07/2025,Cape Coast,Printer,Office Supplies,4,"GHS 1,200.00","GHS 4,631.03",Mobile Money,Completed,Example Email,"GHS 4,800.00",-GHS 168.97,Underpaid
+TXN10023,Nana Asante,nana.asante35@outlook.com,05/06/2024,East Legon,Usb Cable,Accessories,4,GHS 650.00,"GHS 2,692.70",Cash,,Valid Format,"GHS 2,600.00",GHS 92.70,Overpaid
+TXN10024,Sarah Agyeman,sarah.agyeman97@example.com,13/07/2025,Tamale,Mouse,Accessories,4,GHS 250.00,,Bank Transfer,Pending,Example Email,"GHS 1,000.00",,Missing Amount
+TXN10025,Linda Mensah,linda.mensah51@gmail.com,23/09/2024,East Legon,Smartphone,Electronics,4,GHS 650.00,"GHS 2,559.38",Mobile Money,Cancelled,Valid Format,"GHS 2,600.00",-GHS 40.62,Underpaid
+TXN10026,Akosua Brown,akosua.brown84@gmail.com,05/06/2024,Tamale,Usb Cable,Accessories,1,"GHS 4,200.00","GHS 4,775.14",Card,Cancelled,Valid Format,"GHS 4,200.00",GHS 575.14,Overpaid
+TXN10027,Nana Owusu,nana.owusu75@gmail.com,22/07/2024,Tema,Usb Cable,Accessories,2,GHS 75.00,GHS 161.14,Cash,Completed,Valid Format,GHS 150.00,GHS 11.14,Overpaid
+TXN10028,Samuel Smith,samuel.smith44@gmail.com,12/10/2025,Kumasi,Tablet,Electronics,4,GHS 120.00,GHS 520.06,Mobile Money,Cancelled,Valid Format,GHS 480.00,GHS 40.06,Overpaid
+TXN10029,Akosua Agyeman,akosua.agyeman58@yahoo.com,21/05/2025,Tema,Monitor,Electronics,2,GHS 650.00,"GHS 1,429.30",Bank Transfer,Completed,Valid Format,"GHS 1,300.00",GHS 129.30,Overpaid
+TXN10030,Grace Appiah,grace.appiah72@yahoo.com,04/05/2024,Kumasi,Printer,Office Supplies,2,GHS 450.00,GHS 959.39,Bank Transfer,Cancelled,Valid Format,GHS 900.00,GHS 59.39,Overpaid
+TXN10031,Kojo Owusu,kojo.owusu93@yahoo.com,15/07/2024,Kumasi,Monitor,Electronics,3,"GHS 4,200.00","GHS 14,416.31",Mobile Money,Completed,Valid Format,"GHS 12,600.00","GHS 1,816.31",Overpaid
+TXN10032,Abena Agyeman,abena.agyeman6@gmail.com,17/05/2025,Accra,Tablet,Electronics,5,GHS 450.00,"GHS 2,289.04",Cash,Completed,Valid Format,"GHS 2,250.00",GHS 39.04,Overpaid
+TXN10033,Kwame Boateng,kwame.boateng20@outlook.com,02/09/2025,Tema,Monitor,Electronics,5,GHS 900.00,"GHS 4,556.83",Card,Cancelled,Valid Format,"GHS 4,500.00",GHS 56.83,Overpaid
+TXN10034,Efua Agyeman,efua.agyeman85@gmail.com,06/04/2025,Accra,Office Chair,Office Supplies,1,GHS 250.00,GHS 243.01,Bank Transfer,Completed,Valid Format,GHS 250.00,-GHS 6.99,Underpaid
+TXN10035,Kojo Smith,kojo.smith20@outlook.com,08/05/2025,Accra,Usb Cable,Accessories,4,GHS 450.00,"GHS 1,934.88",Card,Pending,Valid Format,"GHS 1,800.00",GHS 134.88,Overpaid
+TXN10036,Akosua Asante,akosua.asante87@gmail.com,28/06/2024,Accra,Tablet,Electronics,4,GHS 450.00,"GHS 1,701.67",Card,Completed,Valid Format,"GHS 1,800.00",-GHS 98.33,Underpaid
+TXN10037,Yaw Osei,yaw.osei53@example.com,10/04/2025,Accra,Printer,Office Supplies,3,GHS 75.00,GHS 257.07,Bank Transfer,Pending,Example Email,GHS 225.00,GHS 32.07,Overpaid
+TXN10038,Mary Smith,mary.smith57@gmail.com,,Kumasi,Office Chair,Office Supplies,5,GHS 250.00,"GHS 1,346.81",Bank Transfer,Completed,Valid Format,"GHS 1,250.00",GHS 96.81,Overpaid
+TXN10039,Abena Appiah,abena.appiah92@outlook.com,06/09/2024,Tema,Monitor,Electronics,4,GHS 250.00,"GHS 1,130.47",Cash,Cancelled,Valid Format,"GHS 1,000.00",GHS 130.47,Overpaid
+TXN10040,Samuel Agyeman,samuel.agyeman1@outlook.com,01/06/2024,Tamale,Office Chair,Office Supplies,3,GHS 650.00,"GHS 2,024.06",Cash,Completed,Valid Format,"GHS 1,950.00",GHS 74.06,Overpaid
+TXN10041,Mary Johnson,mary.johnson49@example.com,07/02/2024,,Headphones,Accessories,5,GHS 650.00,"GHS 3,631.63",Cash,Completed,Example Email,"GHS 3,250.00",GHS 381.63,Overpaid
+TXN10042,Adwoa Osei,adwoa.osei80@example.com,24/01/2025,Accra,Office Chair,Office Supplies,4,"GHS 2,500.00","GHS 9,089.75",Card,Cancelled,Example Email,"GHS 10,000.00",-GHS 910.25,Underpaid
+TXN10043,Kofi Appiah,kofi.appiah22@outlook.com,18/01/2025,Kumasi,Mouse,Accessories,5,GHS 900.00,"GHS 4,686.67",Bank Transfer,Pending,Valid Format,"GHS 4,500.00",GHS 186.67,Overpaid
+TXN10044,Joseph Smith,,24/11/2025,East Legon,Tablet,Electronics,4,GHS 650.00,"GHS 2,981.97",Cash,Cancelled,Missing,"GHS 2,600.00",GHS 381.97,Overpaid
+TXN10045,Kojo Addo,kojo.addo74@outlook.com,05/11/2025,Cape Coast,Office Chair,Office Supplies,5,GHS 45.00,GHS 253.72,Bank Transfer,Completed,Valid Format,GHS 225.00,GHS 28.72,Overpaid
+TXN10046,Adwoa Smith,adwoa.smith97@yahoo.com,27/03/2025,Tema,Printer,Office Supplies,2,GHS 75.00,GHS 169.11,Mobile Money,Cancelled,Valid Format,GHS 150.00,GHS 19.11,Overpaid
+TXN10047,Mary Brown,mary.brown38@outlook.com,19/08/2024,Kumasi,Keyboard,Accessories,5,GHS 650.00,,Mobile Money,Pending,Valid Format,"GHS 3,250.00",,Missing Amount
+TXN10048,Sarah Owusu,sarah.owusu87@yahoo.com,16/09/2025,Accra,Tablet,Electronics,4,GHS 450.00,"GHS 1,912.16",Cash,Completed,Valid Format,"GHS 1,800.00",GHS 112.16,Overpaid
+TXN10049,Linda Addo,linda.addo76@yahoo.com,13/10/2024,Kumasi,Keyboard,Accessories,2,"GHS 1,200.00","GHS 2,426.82",Card,Completed,Valid Format,"GHS 2,400.00",GHS 26.82,Overpaid
+TXN10050,Efua Owusu,efua.owusu59@gmail.com,07/12/2024,Takoradi,Office Chair,Office Supplies,5,GHS 250.00,"GHS 1,146.44",Mobile Money,Cancelled,Valid Format,"GHS 1,250.00",-GHS 103.56,Underpaid
+TXN10051,Abena Boateng,abena.boateng70@outlook.com,01/01/2025,Kumasi,Smartphone,Electronics,1,GHS 120.00,GHS 115.96,Card,Pending,Valid Format,GHS 120.00,-GHS 4.04,Underpaid
+TXN10052,Joseph Acheampong,joseph.acheampong29@gmail.com,20/10/2025,Accra,Smartphone,Electronics,4,GHS 900.00,"GHS 3,623.65",Card,Pending,Valid Format,"GHS 3,600.00",GHS 23.65,Overpaid
+TXN10053,David Acheampong,david.acheampong92@outlook.com,16/03/2025,Takoradi,Tablet,Electronics,1,"GHS 2,500.00","GHS 2,700.52",Card,Cancelled,Valid Format,"GHS 2,500.00",GHS 200.52,Overpaid
+TXN10054,Adwoa Osei,adwoa.osei20@example.com,16/01/2025,Accra,Mouse,Accessories,5,"GHS 2,500.00","GHS 13,005.26",Mobile Money,Cancelled,Example Email,"GHS 12,500.00",GHS 505.26,Overpaid
+TXN10055,Sarah Owusu,sarah.owusu74@yahoo.com,23/07/2025,Tema,Printer,Office Supplies,3,"GHS 4,200.00","GHS 12,052.40",Mobile Money,Completed,Valid Format,"GHS 12,600.00",-GHS 547.60,Underpaid
+TXN10056,Nana Wilson,nana.wilson44@outlook.com,25/05/2024,Tamale,Keyboard,Accessories,5,GHS 250.00,"GHS 1,242.56",Card,Completed,Valid Format,"GHS 1,250.00",-GHS 7.44,Underpaid
+TXN10057,Esther Mensah,esther.mensah87@gmail.com,06/10/2024,Tema,Monitor,Electronics,1,GHS 650.00,GHS 654.86,Mobile Money,Completed,Valid Format,GHS 650.00,GHS 4.86,Overpaid
+TXN10058,Efua Brown,efua.brown18@outlook.com,12/05/2024,Accra,Tablet,Electronics,2,"GHS 2,500.00","GHS 5,198.40",Card,Pending,Valid Format,"GHS 5,000.00",GHS 198.40,Overpaid
+TXN10059,Daniel Johnson,daniel.johnson82@example.com,24/09/2025,Tema,Smartphone,Electronics,3,GHS 75.00,GHS 227.07,Card,Pending,Example Email,GHS 225.00,GHS 2.07,Overpaid
+TXN10060,Yaw Owusu,yaw.owusu66@gmail.com,22/10/2025,Accra,Tablet,Electronics,2,GHS 450.00,GHS 854.39,Bank Transfer,Completed,Valid Format,GHS 900.00,-GHS 45.61,Underpaid
+TXN10061,David Smith,david.smith82@outlook.com,28/03/2025,Accra,Keyboard,Accessories,5,GHS 45.00,GHS 222.30,Card,Pending,Valid Format,GHS 225.00,-GHS 2.70,Underpaid
+TXN10062,Daniel Appiah,daniel.appiah75@gmail.com,02/05/2025,Kumasi,Headphones,Accessories,1,"GHS 1,200.00","GHS 1,111.05",Bank Transfer,Completed,Valid Format,"GHS 1,200.00",-GHS 88.95,Underpaid
+TXN10063,Esther Boateng,esther.boateng47@outlook.com,23/02/2024,Accra,Usb Cable,Accessories,1,"GHS 2,500.00","GHS 2,673.99",Card,Pending,Valid Format,"GHS 2,500.00",GHS 173.99,Overpaid
+TXN10064,Sarah Agyeman,sarah.agyeman84@example.com,20/10/2025,Accra,Headphones,Accessories,5,GHS 75.00,GHS 398.06,Bank Transfer,Pending,Example Email,GHS 375.00,GHS 23.06,Overpaid
+TXN10065,Abena Boateng,abena.boateng10@outlook.com,23/06/2025,Tema,Headphones,Accessories,5,GHS 120.00,GHS 629.59,Cash,Cancelled,Valid Format,GHS 600.00,GHS 29.59,Overpaid
+TXN10066,Kojo Appiah,kojo.appiah79@outlook.com,25/04/2025,Kumasi,Headphones,Accessories,5,"GHS 1,200.00","GHS 6,092.52",Cash,Cancelled,Valid Format,"GHS 6,000.00",GHS 92.52,Overpaid
+TXN10067,Mary Taylor,mary.taylor48@gmail.com,13/06/2024,Takoradi,Keyboard,Accessories,5,GHS 120.00,GHS 664.66,Mobile Money,Completed,Valid Format,GHS 600.00,GHS 64.66,Overpaid
+TXN10068,Kojo Addo,kojo.addo11@outlook.com,09/12/2024,Accra,Laptop,Electronics,3,"GHS 1,200.00","GHS 3,866.46",Mobile Money,Pending,Valid Format,"GHS 3,600.00",GHS 266.46,Overpaid
+TXN10069,Linda Johnson,linda.johnson78@example.com,05/03/2025,Tema,Headphones,Accessories,1,"GHS 1,200.00","GHS 1,259.02",Card,Pending,Example Email,"GHS 1,200.00",GHS 59.02,Overpaid
+TXN10070,Yaw Smith,yaw.smith86@gmail.com,,Accra,Smartphone,Electronics,4,GHS 45.00,GHS 190.61,Card,Cancelled,Valid Format,GHS 180.00,GHS 10.61,Overpaid
+TXN10071,Michael Boateng,michael.boateng6@outlook.com,20/04/2025,Takoradi,Office Chair,Office Supplies,2,GHS 75.00,,Mobile Money,Pending,Valid Format,GHS 150.00,,Missing Amount
+TXN10072,Linda Appiah,linda.appiah33@gmail.com,11/02/2025,East Legon,Headphones,Accessories,3,GHS 900.00,"GHS 3,030.40",Card,Cancelled,Valid Format,"GHS 2,700.00",GHS 330.40,Overpaid
+TXN10073,Akosua Johnson,akosua.johnson55@gmail.com,15/04/2024,Accra,Laptop,Electronics,3,GHS 450.00,"GHS 1,365.50",Cash,Cancelled,Valid Format,"GHS 1,350.00",GHS 15.50,Overpaid
+TXN10074,Kwame Owusu,kwame.owusu86@example.com,26/05/2024,Tamale,Usb Cable,Accessories,4,GHS 45.00,GHS 167.68,Bank Transfer,Cancelled,Example Email,GHS 180.00,-GHS 12.32,Underpaid
+TXN10075,Akosua Darko,akosua.darko18@outlook.com,09/07/2024,Takoradi,Monitor,Electronics,5,GHS 75.00,GHS 362.04,Bank Transfer,Completed,Valid Format,GHS 375.00,-GHS 12.96,Underpaid
+TXN10076,Akosua Appiah,akosua.appiah23@example.com,14/11/2025,Accra,Keyboard,Accessories,5,"GHS 2,500.00","GHS 12,157.38",Bank Transfer,Cancelled,Example Email,"GHS 12,500.00",-GHS 342.62,Underpaid
+TXN10077,Mary Mensah,mary.mensah47@outlook.com,03/08/2024,Kumasi,Keyboard,Accessories,4,"GHS 2,500.00","GHS 10,026.99",Bank Transfer,Completed,Valid Format,"GHS 10,000.00",GHS 26.99,Overpaid
+TXN10078,Abena Wilson,abena.wilson71@yahoo.com,07/05/2024,Kumasi,Smartphone,Electronics,2,GHS 120.00,GHS 235.36,Mobile Money,Pending,Valid Format,GHS 240.00,-GHS 4.64,Underpaid
+TXN10079,Esther Acheampong,esther.acheampong12@yahoo.com,09/11/2025,Accra,Monitor,Electronics,5,GHS 45.00,GHS 248.92,Cash,Pending,Valid Format,GHS 225.00,GHS 23.92,Overpaid
+TXN10080,Mary Wilson,mary.wilson81@outlook.com,19/02/2025,Tamale,Keyboard,Accessories,1,GHS 120.00,GHS 121.19,Card,Completed,Valid Format,GHS 120.00,GHS 1.19,Overpaid
+TXN10081,Sarah Acheampong,sarah.acheampong72@gmail.com,09/04/2024,Tema,Office Chair,Office Supplies,4,"GHS 4,200.00","GHS 16,876.17",Bank Transfer,Completed,Valid Format,"GHS 16,800.00",GHS 76.17,Overpaid
+TXN10082,Mary Mensah,mary.mensah12@example.com,21/02/2024,Cape Coast,Mouse,Accessories,4,GHS 450.00,"GHS 1,861.51",Mobile Money,Pending,Example Email,"GHS 1,800.00",GHS 61.51,Overpaid
+TXN10083,Sarah Acheampong,sarah.acheampong37@gmail.com,30/09/2025,Tamale,Office Chair,Office Supplies,1,GHS 900.00,GHS 893.97,Mobile Money,,Valid Format,GHS 900.00,-GHS 6.03,Underpaid
+TXN10084,Michael Brown,michael.brown61@example.com,22/11/2024,Kumasi,Usb Cable,Accessories,5,GHS 450.00,"GHS 2,358.97",Mobile Money,Cancelled,Example Email,"GHS 2,250.00",GHS 108.97,Overpaid
+TXN10085,Kofi Addo,kofi.addo75@outlook.com,30/04/2025,Tema,Usb Cable,Accessories,5,"GHS 4,200.00","GHS 20,094.60",Cash,Cancelled,Valid Format,"GHS 21,000.00",-GHS 905.40,Underpaid
+TXN10086,Kwame Darko,kwame.darko90@gmail.com,27/07/2024,Kumasi,Keyboard,Accessories,5,"GHS 1,200.00","GHS 6,709.23",Cash,Cancelled,Valid Format,"GHS 6,000.00",GHS 709.23,Overpaid
+TXN10087,Joseph Wilson,joseph.wilson69@outlook.com,27/09/2024,Cape Coast,Office Chair,Office Supplies,2,GHS 450.00,GHS 935.57,Card,Completed,Valid Format,GHS 900.00,GHS 35.57,Overpaid
+TXN10088,Adwoa Agyeman,adwoa.agyeman16@example.com,29/05/2024,Takoradi,Printer,Office Supplies,1,GHS 650.00,GHS 735.15,Mobile Money,Pending,Example Email,GHS 650.00,GHS 85.15,Overpaid
+TXN10089,David Asante,david.asante32@gmail.com,27/02/2025,Tema,Tablet,Electronics,1,GHS 120.00,GHS 108.16,Mobile Money,Cancelled,Valid Format,GHS 120.00,-GHS 11.84,Underpaid
+TXN10090,Kwame Wilson,kwame.wilson99@gmail.com,08/02/2024,Tema,Monitor,Electronics,2,GHS 45.00,GHS 103.44,Mobile Money,Pending,Valid Format,GHS 90.00,GHS 13.44,Overpaid
+TXN10091,Michael Agyeman,michael.agyeman59@example.com,25/04/2024,Cape Coast,Office Chair,Office Supplies,4,GHS 450.00,"GHS 1,943.37",Cash,Cancelled,Example Email,"GHS 1,800.00",GHS 143.37,Overpaid
+TXN10092,Michael Owusu,michael.owusu52@gmail.com,24/09/2024,Accra,Office Chair,Office Supplies,3,GHS 650.00,,Bank Transfer,Cancelled,Valid Format,"GHS 1,950.00",,Missing Amount
+TXN10093,Samuel Wilson,samuel.wilson91@outlook.com,14/08/2024,Kumasi,Printer,Office Supplies,4,GHS 120.00,GHS 486.60,Bank Transfer,Cancelled,Valid Format,GHS 480.00,GHS 6.60,Overpaid
+TXN10094,Esther Taylor,esther.taylor11@example.com,14/07/2025,Accra,Usb Cable,Accessories,5,GHS 120.00,GHS 564.68,Bank Transfer,Cancelled,Example Email,GHS 600.00,-GHS 35.32,Underpaid
+TXN10095,Abena Acheampong,abena.acheampong54@example.com,23/01/2024,Kumasi,Laptop,Electronics,1,GHS 250.00,GHS 261.14,Bank Transfer,Completed,Example Email,GHS 250.00,GHS 11.14,Overpaid
+TXN10096,Yaw Brown,yaw.brown18@example.com,21/01/2025,Kumasi,Headphones,Accessories,5,GHS 120.00,GHS 638.03,Mobile Money,,Example Email,GHS 600.00,GHS 38.03,Overpaid
+TXN10097,Nana Appiah,nana.appiah87@example.com,09/10/2024,Accra,Smartphone,Electronics,1,GHS 45.00,GHS 49.61,Bank Transfer,Pending,Example Email,GHS 45.00,GHS 4.61,Overpaid
+TXN10098,Kwame Asante,kwame.asante95@gmail.com,27/02/2024,Tema,Keyboard,Accessories,3,GHS 250.00,GHS 827.96,Bank Transfer,Completed,Valid Format,GHS 750.00,GHS 77.96,Overpaid
+TXN10099,Kwame Acheampong,kwame.acheampong76@yahoo.com,20/10/2025,Kumasi,Office Chair,Office Supplies,3,GHS 900.00,"GHS 2,705.57",Cash,Cancelled,Valid Format,"GHS 2,700.00",GHS 5.57,Overpaid
+TXN10100,Kwame Acheampong,kwame.acheampong53@example.com,24/10/2025,East Legon,Usb Cable,Accessories,3,GHS 75.00,GHS 232.63,Bank Transfer,Cancelled,Example Email,GHS 225.00,GHS 7.63,Overpaid
+TXN10101,Linda Asante,linda.asante62@yahoo.com,13/07/2024,Takoradi,Monitor,Electronics,4,GHS 250.00,"GHS 1,073.91",Card,Cancelled,Valid Format,"GHS 1,000.00",GHS 73.91,Overpaid
+TXN10102,Samuel Wilson,samuel.wilson64@example.com,27/07/2024,Kumasi,Usb Cable,Accessories,1,"GHS 4,200.00",,Cash,Pending,Example Email,"GHS 4,200.00",,Missing Amount
+TXN10103,Daniel Darko,daniel.darko32@example.com,15/05/2025,Kumasi,Laptop,Electronics,3,GHS 120.00,GHS 336.60,Card,Cancelled,Example Email,GHS 360.00,-GHS 23.40,Underpaid
+TXN10104,Ama Addo,ama.addo18@yahoo.com,02/03/2024,Kumasi,Laptop,Electronics,5,"GHS 1,200.00",,Mobile Money,Completed,Valid Format,"GHS 6,000.00",,Missing Amount
+TXN10105,Grace Brown,grace.brown23@gmail.com,15/09/2024,Takoradi,Office Chair,Office Supplies,4,GHS 75.00,GHS 297.98,Card,Completed,Valid Format,GHS 300.00,-GHS 2.02,Underpaid
+TXN10106,Kwame Owusu,kwame.owusu52@example.com,25/03/2024,Accra,Usb Cable,Accessories,3,"GHS 4,200.00","GHS 14,418.59",Card,Completed,Example Email,"GHS 12,600.00","GHS 1,818.59",Overpaid
+TXN10107,Linda Darko,linda.darko85@gmail.com,27/05/2024,East Legon,Printer,Office Supplies,3,GHS 120.00,GHS 374.76,Cash,Cancelled,Valid Format,GHS 360.00,GHS 14.76,Overpaid
+TXN10108,Akosua Acheampong,akosua.acheampong96@outlook.com,20/09/2025,Tamale,Mouse,Accessories,3,GHS 45.00,GHS 142.90,Cash,Completed,Valid Format,GHS 135.00,GHS 7.90,Overpaid
+TXN10109,Nana Brown,nana.brown32@gmail.com,02/02/2025,Cape Coast,Smartphone,Electronics,1,GHS 45.00,GHS 51.11,Cash,,Valid Format,GHS 45.00,GHS 6.11,Overpaid
+TXN10110,Sarah Acheampong,,26/07/2025,Accra,Headphones,Accessories,2,GHS 900.00,"GHS 1,696.28",Mobile Money,Completed,Missing,"GHS 1,800.00",-GHS 103.72,Underpaid
+TXN10111,Sarah Agyeman,sarah.agyeman32@example.com,02/09/2025,Accra,Headphones,Accessories,4,GHS 650.00,"GHS 2,626.14",Bank Transfer,Completed,Example Email,"GHS 2,600.00",GHS 26.14,Overpaid
+TXN10112,Daniel Osei,daniel.osei38@example.com,02/06/2025,Kumasi,Tablet,Electronics,5,GHS 250.00,"GHS 1,310.07",Bank Transfer,Cancelled,Example Email,"GHS 1,250.00",GHS 60.07,Overpaid
+TXN10113,Akosua Taylor,akosua.taylor53@example.com,09/03/2025,East Legon,Keyboard,Accessories,5,"GHS 1,200.00","GHS 6,273.37",Card,Completed,Example Email,"GHS 6,000.00",GHS 273.37,Overpaid
+TXN10114,Sarah Boateng,sarah.boateng83@gmail.com,05/12/2024,Tema,Keyboard,Accessories,1,GHS 450.00,GHS 429.98,Cash,Cancelled,Valid Format,GHS 450.00,-GHS 20.02,Underpaid
+TXN10115,Mary Owusu,mary.owusu38@example.com,22/12/2024,Accra,Monitor,Electronics,2,"GHS 2,500.00","GHS 5,103.66",Card,Completed,Example Email,"GHS 5,000.00",GHS 103.66,Overpaid
+TXN10116,Kofi Smith,kofi.smith22@yahoo.com,18/04/2025,Tema,Tablet,Electronics,2,GHS 120.00,GHS 254.43,Mobile Money,Completed,Valid Format,GHS 240.00,GHS 14.43,Overpaid
+TXN10117,Adwoa Brown,adwoa.brown91@gmail.com,20/07/2024,Tema,Smartphone,Electronics,4,"GHS 2,500.00","GHS 11,414.79",Bank Transfer,Pending,Valid Format,"GHS 10,000.00","GHS 1,414.79",Overpaid
+TXN10118,Nana Wilson,nana.wilson79@gmail.com,17/01/2025,Accra,Headphones,Accessories,4,"GHS 4,200.00","GHS 15,699.04",Mobile Money,Pending,Valid Format,"GHS 16,800.00","-GHS 1,100.96",Underpaid
+TXN10119,Joseph Darko,joseph.darko7@outlook.com,29/07/2025,Kumasi,Office Chair,Office Supplies,4,"GHS 1,200.00","GHS 4,818.76",Bank Transfer,Pending,Valid Format,"GHS 4,800.00",GHS 18.76,Overpaid
+TXN10120,Joseph Darko,joseph.darko96@example.com,10/01/2025,Accra,Monitor,Electronics,1,"GHS 1,200.00","GHS 1,243.91",Bank Transfer,Cancelled,Example Email,"GHS 1,200.00",GHS 43.91,Overpaid
+TXN10121,Akosua Appiah,akosua.appiah16@yahoo.com,16/09/2025,Kumasi,Printer,Office Supplies,2,GHS 250.00,GHS 551.69,Mobile Money,Cancelled,Valid Format,GHS 500.00,GHS 51.69,Overpaid
+TXN10122,Samuel Wilson,samuel.wilson87@gmail.com,10/10/2024,Accra,Headphones,Accessories,2,GHS 250.00,GHS 468.28,Cash,Completed,Valid Format,GHS 500.00,-GHS 31.72,Underpaid
+TXN10123,Akosua Addo,akosua.addo66@outlook.com,18/08/2025,Kumasi,Mouse,Accessories,1,"GHS 1,200.00","GHS 1,270.45",Mobile Money,Cancelled,Valid Format,"GHS 1,200.00",GHS 70.45,Overpaid
+TXN10124,Michael Acheampong,michael.acheampong74@yahoo.com,19/02/2024,Accra,Mouse,Accessories,4,GHS 45.00,GHS 167.59,Cash,Completed,Valid Format,GHS 180.00,-GHS 12.41,Underpaid
+TXN10125,Adwoa Owusu,adwoa.owusu84@outlook.com,02/09/2025,Accra,Usb Cable,Accessories,2,GHS 900.00,,Bank Transfer,,Valid Format,"GHS 1,800.00",,Missing Amount
+TXN10126,Michael Taylor,michael.taylor16@example.com,14/04/2024,Accra,Printer,Office Supplies,3,GHS 120.00,GHS 358.44,Cash,Completed,Example Email,GHS 360.00,-GHS 1.56,Underpaid
+TXN10127,Efua Smith,efua.smith96@yahoo.com,12/04/2024,Tema,Smartphone,Electronics,5,GHS 900.00,"GHS 4,445.48",Mobile Money,Cancelled,Valid Format,"GHS 4,500.00",-GHS 54.52,Underpaid
+TXN10128,Ama Taylor,ama.taylor85@outlook.com,23/10/2025,Tema,Laptop,Electronics,2,"GHS 1,200.00","GHS 2,391.53",Cash,Completed,Valid Format,"GHS 2,400.00",-GHS 8.47,Underpaid
+TXN10129,David Addo,david.addo47@yahoo.com,10/03/2024,Accra,Mouse,Accessories,1,GHS 45.00,GHS 51.17,Card,Completed,Valid Format,GHS 45.00,GHS 6.17,Overpaid
+TXN10130,Esther Boateng,esther.boateng36@gmail.com,07/03/2025,Kumasi,Smartphone,Electronics,1,GHS 450.00,GHS 483.60,Mobile Money,Cancelled,Valid Format,GHS 450.00,GHS 33.60,Overpaid
+TXN10131,Yaw Owusu,yaw.owusu2@yahoo.com,22/09/2024,East Legon,Smartphone,Electronics,3,GHS 75.00,GHS 245.89,Card,Completed,Valid Format,GHS 225.00,GHS 20.89,Overpaid
+TXN10132,Sarah Mensah,sarah.mensah64@yahoo.com,28/04/2024,Accra,Headphones,Accessories,1,GHS 45.00,GHS 50.16,Mobile Money,Pending,Valid Format,GHS 45.00,GHS 5.16,Overpaid
+TXN10133,Grace Asante,grace.asante42@yahoo.com,16/01/2025,East Legon,Tablet,Electronics,1,GHS 120.00,GHS 114.70,Mobile Money,Cancelled,Valid Format,GHS 120.00,-GHS 5.30,Underpaid
+TXN10134,Joseph Mensah,joseph.mensah48@yahoo.com,12/01/2025,,Printer,Office Supplies,2,"GHS 2,500.00","GHS 5,450.60",Mobile Money,,Valid Format,"GHS 5,000.00",GHS 450.60,Overpaid
+TXN10135,Daniel Taylor,daniel.taylor95@outlook.com,02/03/2024,Tamale,Smartphone,Electronics,1,GHS 45.00,GHS 50.86,Cash,Completed,Valid Format,GHS 45.00,GHS 5.86,Overpaid
+TXN10136,Akosua Darko,akosua.darko73@gmail.com,18/11/2024,Takoradi,Usb Cable,Accessories,3,GHS 650.00,"GHS 1,975.72",Cash,Completed,Valid Format,"GHS 1,950.00",GHS 25.72,Overpaid
+TXN10137,Grace Owusu,grace.owusu69@outlook.com,02/05/2024,Takoradi,Mouse,Accessories,3,"GHS 4,200.00","GHS 11,467.04",Mobile Money,Cancelled,Valid Format,"GHS 12,600.00","-GHS 1,132.96",Underpaid
+TXN10138,Yaw Mensah,yaw.mensah52@example.com,,Accra,Smartphone,Electronics,2,GHS 120.00,GHS 227.89,Card,Completed,Example Email,GHS 240.00,-GHS 12.11,Underpaid
+TXN10139,Efua Wilson,efua.wilson83@example.com,05/05/2024,East Legon,Mouse,Accessories,1,GHS 120.00,GHS 135.72,Card,Pending,Example Email,GHS 120.00,GHS 15.72,Overpaid
+TXN10140,Adwoa Agyeman,adwoa.agyeman58@yahoo.com,25/02/2025,Kumasi,Printer,Office Supplies,1,GHS 450.00,GHS 448.09,Card,Completed,Valid Format,GHS 450.00,-GHS 1.91,Underpaid
+TXN10141,Mary Osei,mary.osei73@outlook.com,14/10/2024,Tema,Office Chair,Office Supplies,4,"GHS 2,500.00","GHS 9,893.58",Mobile Money,Cancelled,Valid Format,"GHS 10,000.00",-GHS 106.42,Underpaid
+TXN10142,Kojo Darko,kojo.darko50@outlook.com,21/11/2024,Takoradi,Tablet,Electronics,1,GHS 650.00,GHS 738.98,Bank Transfer,Completed,Valid Format,GHS 650.00,GHS 88.98,Overpaid
+TXN10143,Kojo Darko,,13/05/2024,Tema,Printer,Office Supplies,3,GHS 45.00,GHS 122.24,Card,Completed,Missing,GHS 135.00,-GHS 12.76,Underpaid
+TXN10144,Daniel Darko,daniel.darko13@outlook.com,16/10/2025,Takoradi,Headphones,Accessories,2,"GHS 2,500.00","GHS 5,366.95",Mobile Money,Pending,Valid Format,"GHS 5,000.00",GHS 366.95,Overpaid
+TXN10145,Ama Johnson,ama.johnson74@example.com,21/11/2024,Kumasi,Keyboard,Accessories,5,GHS 75.00,GHS 425.31,Card,,Example Email,GHS 375.00,GHS 50.31,Overpaid
+TXN10146,Efua Asante,efua.asante89@gmail.com,24/03/2025,Kumasi,Usb Cable,Accessories,4,"GHS 1,200.00","GHS 5,378.12",Bank Transfer,Pending,Valid Format,"GHS 4,800.00",GHS 578.12,Overpaid
+TXN10147,Kwame Agyeman,kwame.agyeman3@outlook.com,13/06/2024,Accra,Headphones,Accessories,1,GHS 650.00,GHS 681.53,Cash,Completed,Valid Format,GHS 650.00,GHS 31.53,Overpaid
+TXN10148,Efua Asante,efua.asante53@outlook.com,16/07/2025,Accra,Office Chair,Office Supplies,3,GHS 45.00,GHS 135.93,Cash,Completed,Valid Format,GHS 135.00,GHS 0.93,Overpaid
+TXN10149,Akosua Appiah,akosua.appiah15@outlook.com,19/10/2025,Accra,Office Chair,Office Supplies,3,GHS 900.00,"GHS 2,679.35",Mobile Money,Pending,Valid Format,"GHS 2,700.00",-GHS 20.65,Underpaid
+TXN10150,Kofi Owusu,kofi.owusu86@outlook.com,03/03/2024,Takoradi,Smartphone,Electronics,4,"GHS 2,500.00","GHS 10,717.67",Mobile Money,Pending,Valid Format,"GHS 10,000.00",GHS 717.67,Overpaid
+TXN10151,Samuel Brown,samuel.brown74@yahoo.com,04/08/2024,Accra,Usb Cable,Accessories,4,GHS 75.00,GHS 344.12,Card,Completed,Valid Format,GHS 300.00,GHS 44.12,Overpaid
+TXN10152,Daniel Acheampong,daniel.acheampong42@outlook.com,24/08/2025,Kumasi,Usb Cable,Accessories,1,GHS 900.00,GHS 843.67,Mobile Money,Cancelled,Valid Format,GHS 900.00,-GHS 56.33,Underpaid
+TXN10153,Sarah Wilson,sarah.wilson53@outlook.com,09/10/2024,Accra,Monitor,Electronics,5,GHS 900.00,"GHS 4,093.63",Card,Cancelled,Valid Format,"GHS 4,500.00",-GHS 406.37,Underpaid
+TXN10154,Nana Agyeman,nana.agyeman63@gmail.com,24/11/2024,East Legon,Printer,Office Supplies,5,GHS 75.00,GHS 355.12,Mobile Money,Pending,Valid Format,GHS 375.00,-GHS 19.88,Underpaid
+TXN10155,Akosua Agyeman,akosua.agyeman91@example.com,16/07/2024,Cape Coast,Tablet,Electronics,2,GHS 45.00,GHS 91.27,Card,,Example Email,GHS 90.00,GHS 1.27,Overpaid
+TXN10156,Sarah Appiah,sarah.appiah77@example.com,16/06/2024,Tema,Office Chair,Office Supplies,1,GHS 450.00,GHS 408.09,Bank Transfer,Completed,Example Email,GHS 450.00,-GHS 41.91,Underpaid
+TXN10157,Grace Acheampong,grace.acheampong3@gmail.com,17/08/2024,Accra,Tablet,Electronics,3,GHS 450.00,"GHS 1,358.03",Cash,Pending,Valid Format,"GHS 1,350.00",GHS 8.03,Overpaid
+TXN10158,Samuel Smith,samuel.smith48@outlook.com,17/10/2025,Accra,Usb Cable,Accessories,3,GHS 450.00,"GHS 1,278.57",Cash,,Valid Format,"GHS 1,350.00",-GHS 71.43,Underpaid
+TXN10159,Mary Agyeman,mary.agyeman34@example.com,13/07/2024,Accra,Monitor,Electronics,2,"GHS 2,500.00","GHS 5,297.89",Cash,Cancelled,Example Email,"GHS 5,000.00",GHS 297.89,Overpaid
+TXN10160,Abena Johnson,abena.johnson34@yahoo.com,16/08/2024,Kumasi,Usb Cable,Accessories,3,GHS 650.00,"GHS 1,882.02",Card,Completed,Valid Format,"GHS 1,950.00",-GHS 67.98,Underpaid
+TXN10161,Samuel Owusu,samuel.owusu88@example.com,24/07/2024,Accra,Headphones,Accessories,5,"GHS 1,200.00","GHS 5,614.84",Mobile Money,Completed,Example Email,"GHS 6,000.00",-GHS 385.16,Underpaid
+TXN10162,Yaw Darko,yaw.darko98@yahoo.com,10/10/2025,Tamale,Keyboard,Accessories,4,GHS 900.00,"GHS 3,244.20",Bank Transfer,Completed,Valid Format,"GHS 3,600.00",-GHS 355.80,Underpaid
+TXN10163,Kojo Asante,kojo.asante89@outlook.com,07/03/2024,East Legon,Headphones,Accessories,3,"GHS 1,200.00","GHS 3,895.05",Card,Cancelled,Valid Format,"GHS 3,600.00",GHS 295.05,Overpaid
+TXN10164,Daniel Mensah,daniel.mensah30@yahoo.com,22/06/2024,Tema,Laptop,Electronics,1,GHS 900.00,"GHS 1,007.22",Mobile Money,Completed,Valid Format,GHS 900.00,GHS 107.22,Overpaid
+TXN10165,Grace Appiah,grace.appiah49@gmail.com,07/10/2025,East Legon,Smartphone,Electronics,1,"GHS 2,500.00","GHS 2,418.74",Card,Cancelled,Valid Format,"GHS 2,500.00",-GHS 81.26,Underpaid
+TXN10166,Kofi Appiah,kofi.appiah26@yahoo.com,23/02/2025,,Smartphone,Electronics,5,"GHS 1,200.00","GHS 6,765.53",Bank Transfer,Pending,Valid Format,"GHS 6,000.00",GHS 765.53,Overpaid
+TXN10167,Samuel Owusu,samuel.owusu93@gmail.com,27/09/2024,Tamale,Smartphone,Electronics,2,GHS 45.00,GHS 100.18,Mobile Money,Completed,Valid Format,GHS 90.00,GHS 10.18,Overpaid
+TXN10168,Yaw Osei,yaw.osei46@example.com,16/12/2024,Accra,Headphones,Accessories,4,"GHS 1,200.00","GHS 4,646.20",Mobile Money,Cancelled,Example Email,"GHS 4,800.00",-GHS 153.80,Underpaid
+TXN10169,Grace Wilson,grace.wilson76@example.com,,Accra,Monitor,Electronics,2,"GHS 1,200.00","GHS 2,712.24",Bank Transfer,Completed,Example Email,"GHS 2,400.00",GHS 312.24,Overpaid
+TXN10170,Samuel Acheampong,samuel.acheampong89@gmail.com,18/10/2025,Accra,Headphones,Accessories,5,"GHS 4,200.00","GHS 19,186.47",Card,Pending,Valid Format,"GHS 21,000.00","-GHS 1,813.53",Underpaid
+TXN10171,Adwoa Mensah,adwoa.mensah65@yahoo.com,30/03/2025,Accra,Mouse,Accessories,4,"GHS 1,200.00","GHS 4,699.27",Mobile Money,Cancelled,Valid Format,"GHS 4,800.00",-GHS 100.73,Underpaid
+TXN10172,Esther Darko,esther.darko82@outlook.com,15/12/2024,Accra,Tablet,Electronics,2,"GHS 1,200.00","GHS 2,359.18",Bank Transfer,Completed,Valid Format,"GHS 2,400.00",-GHS 40.82,Underpaid
+TXN10173,Nana Acheampong,nana.acheampong67@outlook.com,23/02/2025,Takoradi,Smartphone,Electronics,2,GHS 250.00,GHS 465.09,Card,Cancelled,Valid Format,GHS 500.00,-GHS 34.91,Underpaid
+TXN10174,Joseph Smith,,19/03/2025,Tema,Usb Cable,Accessories,5,GHS 120.00,GHS 643.77,Cash,Completed,Missing,GHS 600.00,GHS 43.77,Overpaid
+TXN10175,Kojo Agyeman,kojo.agyeman51@outlook.com,06/08/2025,Takoradi,Monitor,Electronics,5,GHS 650.00,"GHS 3,503.40",Cash,Completed,Valid Format,"GHS 3,250.00",GHS 253.40,Overpaid
+TXN10176,Yaw Acheampong,yaw.acheampong70@outlook.com,14/11/2025,Kumasi,Mouse,Accessories,5,GHS 450.00,"GHS 2,518.58",Mobile Money,Pending,Valid Format,"GHS 2,250.00",GHS 268.58,Overpaid
+TXN10177,Yaw Agyeman,yaw.agyeman88@outlook.com,08/07/2025,Accra,Office Chair,Office Supplies,4,GHS 75.00,GHS 316.21,Mobile Money,Completed,Valid Format,GHS 300.00,GHS 16.21,Overpaid
+TXN10178,Daniel Addo,daniel.addo54@outlook.com,29/03/2025,Takoradi,Headphones,Accessories,3,"GHS 4,200.00","GHS 13,061.84",Cash,Pending,Valid Format,"GHS 12,600.00",GHS 461.84,Overpaid
+TXN10179,Kofi Addo,kofi.addo6@example.com,01/06/2024,Accra,Monitor,Electronics,2,GHS 45.00,GHS 84.46,Card,Completed,Example Email,GHS 90.00,-GHS 5.54,Underpaid
+TXN10180,Michael Acheampong,michael.acheampong29@yahoo.com,17/02/2025,Tema,Printer,Office Supplies,2,GHS 650.00,"GHS 1,277.60",Mobile Money,Completed,Valid Format,"GHS 1,300.00",-GHS 22.40,Underpaid
+TXN10181,Joseph Asante,joseph.asante83@yahoo.com,26/04/2024,Kumasi,Laptop,Electronics,3,GHS 45.00,GHS 152.26,Bank Transfer,Cancelled,Valid Format,GHS 135.00,GHS 17.26,Overpaid
+TXN10182,Kofi Boateng,kofi.boateng99@gmail.com,10/03/2025,Tamale,Smartphone,Electronics,4,GHS 75.00,,Mobile Money,Pending,Valid Format,GHS 300.00,,Missing Amount
+TXN10183,Kojo Wilson,kojo.wilson34@example.com,20/11/2025,Kumasi,Printer,Office Supplies,5,GHS 75.00,GHS 408.37,Mobile Money,Pending,Example Email,GHS 375.00,GHS 33.37,Overpaid
+TXN10184,Joseph Addo,joseph.addo51@gmail.com,07/12/2025,Accra,Printer,Office Supplies,2,GHS 450.00,GHS 962.39,Mobile Money,Pending,Valid Format,GHS 900.00,GHS 62.39,Overpaid
+TXN10185,Linda Acheampong,linda.acheampong11@outlook.com,23/10/2025,Tema,Usb Cable,Accessories,2,GHS 250.00,GHS 527.11,Bank Transfer,Completed,Valid Format,GHS 500.00,GHS 27.11,Overpaid
+TXN10186,Nana Smith,nana.smith9@outlook.com,11/05/2024,Tamale,Monitor,Electronics,5,GHS 75.00,GHS 421.89,Card,Cancelled,Valid Format,GHS 375.00,GHS 46.89,Overpaid
+TXN10187,Grace Boateng,grace.boateng1@outlook.com,03/01/2025,Accra,Headphones,Accessories,3,"GHS 1,200.00","GHS 3,656.56",Mobile Money,Cancelled,Valid Format,"GHS 3,600.00",GHS 56.56,Overpaid
+TXN10188,Linda Asante,linda.asante34@gmail.com,18/08/2025,Kumasi,Headphones,Accessories,5,GHS 250.00,"GHS 1,408.22",Mobile Money,Pending,Valid Format,"GHS 1,250.00",GHS 158.22,Overpaid
+TXN10189,Samuel Owusu,samuel.owusu51@outlook.com,20/09/2025,Accra,Headphones,Accessories,2,"GHS 1,200.00","GHS 2,255.53",Card,Completed,Valid Format,"GHS 2,400.00",-GHS 144.47,Underpaid
+TXN10190,Mary Asante,mary.asante9@outlook.com,04/01/2025,Kumasi,Monitor,Electronics,4,GHS 45.00,GHS 163.80,Cash,Completed,Valid Format,GHS 180.00,-GHS 16.20,Underpaid
+TXN10191,Sarah Darko,sarah.darko84@gmail.com,27/12/2024,Takoradi,Monitor,Electronics,4,"GHS 4,200.00","GHS 15,147.71",Cash,Cancelled,Valid Format,"GHS 16,800.00","-GHS 1,652.29",Underpaid
+TXN10192,Kofi Smith,kofi.smith30@example.com,03/08/2024,Tema,Printer,Office Supplies,4,GHS 45.00,GHS 172.97,Cash,Completed,Example Email,GHS 180.00,-GHS 7.03,Underpaid
+TXN10193,Yaw Acheampong,yaw.acheampong52@gmail.com,09/08/2024,Tema,Headphones,Accessories,4,"GHS 1,200.00","GHS 4,524.68",Mobile Money,Pending,Valid Format,"GHS 4,800.00",-GHS 275.32,Underpaid
+TXN10194,Michael Wilson,michael.wilson59@gmail.com,31/05/2025,Kumasi,Smartphone,Electronics,5,GHS 75.00,GHS 354.13,Cash,Pending,Valid Format,GHS 375.00,-GHS 20.87,Underpaid
+TXN10195,Ama Wilson,ama.wilson87@example.com,22/08/2024,Tema,Office Chair,Office Supplies,4,GHS 650.00,"GHS 2,722.88",Mobile Money,Pending,Example Email,"GHS 2,600.00",GHS 122.88,Overpaid
+TXN10196,Grace Agyeman,grace.agyeman25@gmail.com,08/01/2024,Tema,Printer,Office Supplies,3,GHS 900.00,"GHS 2,674.53",Mobile Money,Completed,Valid Format,"GHS 2,700.00",-GHS 25.47,Underpaid
+TXN10197,Efua Addo,efua.addo71@example.com,14/08/2025,Accra,Headphones,Accessories,4,GHS 120.00,GHS 534.60,Cash,Cancelled,Example Email,GHS 480.00,GHS 54.60,Overpaid
+TXN10198,Linda Darko,linda.darko90@gmail.com,28/05/2024,Tema,Mouse,Accessories,4,GHS 75.00,GHS 274.81,Mobile Money,Completed,Valid Format,GHS 300.00,-GHS 25.19,Underpaid
+TXN10199,Kwame Brown,kwame.brown23@example.com,,Accra,Office Chair,Office Supplies,5,"GHS 2,500.00","GHS 12,861.92",Card,Cancelled,Example Email,"GHS 12,500.00",GHS 361.92,Overpaid
+TXN10200,Sarah Smith,sarah.smith51@example.com,02/04/2024,Takoradi,Mouse,Accessories,5,"GHS 4,200.00","GHS 20,727.50",Cash,Completed,Example Email,"GHS 21,000.00",-GHS 272.50,Underpaid
+TXN10201,Linda Owusu,linda.owusu65@outlook.com,04/07/2025,Accra,Usb Cable,Accessories,4,GHS 900.00,"GHS 3,746.85",Card,Cancelled,Valid Format,"GHS 3,600.00",GHS 146.85,Overpaid
+TXN10202,Kojo Smith,kojo.smith90@yahoo.com,26/09/2024,Tamale,Usb Cable,Accessories,4,GHS 650.00,"GHS 2,389.42",Bank Transfer,Completed,Valid Format,"GHS 2,600.00",-GHS 210.58,Underpaid
+TXN10203,Kojo Johnson,kojo.johnson31@outlook.com,08/06/2024,Accra,Keyboard,Accessories,1,"GHS 1,200.00","GHS 1,264.15",Mobile Money,Completed,Valid Format,"GHS 1,200.00",GHS 64.15,Overpaid
+TXN10204,Samuel Agyeman,samuel.agyeman51@yahoo.com,07/07/2025,Accra,Laptop,Electronics,4,GHS 120.00,GHS 486.86,Cash,Pending,Valid Format,GHS 480.00,GHS 6.86,Overpaid
+TXN10205,Sarah Darko,sarah.darko34@yahoo.com,09/01/2025,East Legon,Headphones,Accessories,2,GHS 900.00,"GHS 1,935.32",Bank Transfer,Cancelled,Valid Format,"GHS 1,800.00",GHS 135.32,Overpaid
+TXN10206,Adwoa Brown,adwoa.brown31@example.com,29/04/2025,Tamale,Monitor,Electronics,4,GHS 120.00,GHS 551.47,Mobile Money,Completed,Example Email,GHS 480.00,GHS 71.47,Overpaid
+TXN10207,Yaw Mensah,yaw.mensah28@outlook.com,01/04/2025,Accra,Office Chair,Office Supplies,3,GHS 650.00,"GHS 1,764.67",Cash,Cancelled,Valid Format,"GHS 1,950.00",-GHS 185.33,Underpaid
+TXN10208,Michael Smith,michael.smith66@example.com,19/04/2025,Kumasi,Keyboard,Accessories,3,GHS 900.00,"GHS 2,856.11",Mobile Money,Completed,Example Email,"GHS 2,700.00",GHS 156.11,Overpaid
+TXN10209,Daniel Agyeman,daniel.agyeman57@outlook.com,24/01/2024,Kumasi,Tablet,Electronics,3,GHS 75.00,GHS 214.34,Cash,Pending,Valid Format,GHS 225.00,-GHS 10.66,Underpaid
+TXN10210,Akosua Owusu,akosua.owusu34@yahoo.com,17/10/2024,Tamale,Keyboard,Accessories,2,"GHS 2,500.00",,Mobile Money,Pending,Valid Format,"GHS 5,000.00",,Missing Amount
+TXN10211,Linda Boateng,linda.boateng76@example.com,16/10/2025,Tamale,Headphones,Accessories,3,"GHS 1,200.00","GHS 3,725.70",Cash,Cancelled,Example Email,"GHS 3,600.00",GHS 125.70,Overpaid
+TXN10212,Linda Mensah,linda.mensah89@example.com,26/10/2024,East Legon,Headphones,Accessories,1,"GHS 2,500.00","GHS 2,483.53",Cash,Cancelled,Example Email,"GHS 2,500.00",-GHS 16.47,Underpaid
+TXN10213,Adwoa Owusu,adwoa.owusu55@yahoo.com,10/05/2024,Cape Coast,Tablet,Electronics,5,GHS 450.00,"GHS 2,257.26",Bank Transfer,Pending,Valid Format,"GHS 2,250.00",GHS 7.26,Overpaid
+TXN10214,Abena Mensah,abena.mensah69@gmail.com,09/01/2024,Accra,Tablet,Electronics,1,"GHS 1,200.00","GHS 1,145.16",Card,Completed,Valid Format,"GHS 1,200.00",-GHS 54.84,Underpaid
+TXN10215,Abena Mensah,abena.mensah35@example.com,25/01/2025,Accra,Smartphone,Electronics,2,GHS 900.00,"GHS 1,967.05",Bank Transfer,Completed,Example Email,"GHS 1,800.00",GHS 167.05,Overpaid
+TXN10216,Nana Wilson,nana.wilson42@yahoo.com,16/09/2024,Takoradi,Keyboard,Accessories,2,GHS 650.00,"GHS 1,458.44",Mobile Money,Pending,Valid Format,"GHS 1,300.00",GHS 158.44,Overpaid
+TXN10217,Kojo Mensah,kojo.mensah6@example.com,26/05/2025,Kumasi,Office Chair,Office Supplies,3,GHS 45.00,GHS 123.52,Card,Cancelled,Example Email,GHS 135.00,-GHS 11.48,Underpaid
+TXN10218,Efua Mensah,efua.mensah89@example.com,24/03/2025,Accra,Usb Cable,Accessories,4,GHS 250.00,"GHS 1,041.68",Cash,Completed,Example Email,"GHS 1,000.00",GHS 41.68,Overpaid
+TXN10219,Joseph Agyeman,joseph.agyeman34@outlook.com,20/01/2024,Kumasi,Office Chair,Office Supplies,5,GHS 250.00,"GHS 1,225.22",Cash,Pending,Valid Format,"GHS 1,250.00",-GHS 24.78,Underpaid
+TXN10220,Grace Smith,grace.smith42@gmail.com,01/07/2024,East Legon,Printer,Office Supplies,4,GHS 250.00,GHS 924.69,Mobile Money,Completed,Valid Format,"GHS 1,000.00",-GHS 75.31,Underpaid
+TXN10221,Esther Johnson,esther.johnson10@gmail.com,22/03/2024,Accra,Monitor,Electronics,1,GHS 650.00,GHS 675.68,Card,Cancelled,Valid Format,GHS 650.00,GHS 25.68,Overpaid
+TXN10222,Efua Acheampong,efua.acheampong13@gmail.com,11/09/2024,Accra,Tablet,Electronics,2,"GHS 2,500.00","GHS 5,436.49",Card,Pending,Valid Format,"GHS 5,000.00",GHS 436.49,Overpaid
+TXN10223,Linda Addo,linda.addo65@outlook.com,18/11/2024,Tamale,Usb Cable,Accessories,3,GHS 650.00,"GHS 1,956.02",Mobile Money,Cancelled,Valid Format,"GHS 1,950.00",GHS 6.02,Overpaid
+TXN10224,Joseph Addo,joseph.addo1@gmail.com,05/11/2024,Cape Coast,Printer,Office Supplies,2,GHS 250.00,GHS 556.97,Cash,,Valid Format,GHS 500.00,GHS 56.97,Overpaid
+TXN10225,Sarah Boateng,sarah.boateng18@outlook.com,04/04/2024,Tema,Smartphone,Electronics,2,GHS 75.00,GHS 162.13,Mobile Money,Completed,Valid Format,GHS 150.00,GHS 12.13,Overpaid
+TXN10226,Daniel Owusu,daniel.owusu8@outlook.com,20/08/2024,Tema,Printer,Office Supplies,4,GHS 45.00,GHS 175.72,Mobile Money,Completed,Valid Format,GHS 180.00,-GHS 4.28,Underpaid
+TXN10227,Daniel Appiah,daniel.appiah97@gmail.com,25/03/2024,East Legon,Headphones,Accessories,1,"GHS 2,500.00","GHS 2,499.49",Bank Transfer,Completed,Valid Format,"GHS 2,500.00",-GHS 0.51,Underpaid
+TXN10228,David Asante,david.asante72@yahoo.com,12/08/2025,Tema,Monitor,Electronics,4,GHS 900.00,"GHS 3,568.74",Bank Transfer,Pending,Valid Format,"GHS 3,600.00",-GHS 31.26,Underpaid
+TXN10229,Kwame Wilson,kwame.wilson30@yahoo.com,25/02/2024,,Office Chair,Office Supplies,2,GHS 450.00,GHS 813.09,Bank Transfer,Pending,Valid Format,GHS 900.00,-GHS 86.91,Underpaid
+TXN10230,Adwoa Acheampong,adwoa.acheampong62@yahoo.com,23/06/2025,Accra,Laptop,Electronics,1,GHS 450.00,GHS 427.58,Mobile Money,Completed,Valid Format,GHS 450.00,-GHS 22.42,Underpaid
+TXN10231,Sarah Taylor,sarah.taylor14@gmail.com,04/06/2025,Accra,Laptop,Electronics,4,"GHS 4,200.00","GHS 17,352.55",Mobile Money,Cancelled,Valid Format,"GHS 16,800.00",GHS 552.55,Overpaid
+TXN10232,Yaw Mensah,yaw.mensah45@outlook.com,09/10/2024,Tamale,Headphones,Accessories,4,GHS 45.00,GHS 204.49,Bank Transfer,Completed,Valid Format,GHS 180.00,GHS 24.49,Overpaid
+TXN10233,Abena Addo,abena.addo40@outlook.com,01/12/2025,Tema,Usb Cable,Accessories,3,"GHS 2,500.00","GHS 8,455.43",Card,Pending,Valid Format,"GHS 7,500.00",GHS 955.43,Overpaid
+TXN10234,Kofi Boateng,kofi.boateng41@yahoo.com,25/02/2025,Accra,Usb Cable,Accessories,3,GHS 120.00,GHS 394.12,Bank Transfer,Pending,Valid Format,GHS 360.00,GHS 34.12,Overpaid
+TXN10235,Ama Osei,ama.osei11@example.com,07/07/2024,Accra,Mouse,Accessories,2,GHS 120.00,GHS 227.60,Bank Transfer,Cancelled,Example Email,GHS 240.00,-GHS 12.40,Underpaid
+TXN10236,Yaw Wilson,yaw.wilson57@example.com,12/02/2024,Kumasi,Laptop,Electronics,4,GHS 650.00,"GHS 2,596.20",Bank Transfer,Cancelled,Example Email,"GHS 2,600.00",-GHS 3.80,Underpaid
+TXN10237,Kojo Acheampong,kojo.acheampong69@example.com,20/02/2024,East Legon,Laptop,Electronics,4,GHS 450.00,"GHS 1,968.15",Bank Transfer,Cancelled,Example Email,"GHS 1,800.00",GHS 168.15,Overpaid
+TXN10238,Akosua Johnson,akosua.johnson65@gmail.com,06/02/2025,Kumasi,Headphones,Accessories,1,GHS 120.00,GHS 121.61,Card,Completed,Valid Format,GHS 120.00,GHS 1.61,Overpaid
+TXN10239,Sarah Owusu,sarah.owusu68@example.com,17/07/2025,Tema,Laptop,Electronics,2,GHS 650.00,"GHS 1,353.78",Bank Transfer,Cancelled,Example Email,"GHS 1,300.00",GHS 53.78,Overpaid
+TXN10240,Kofi Wilson,kofi.wilson17@yahoo.com,25/05/2025,Accra,Smartphone,Electronics,5,"GHS 1,200.00","GHS 5,756.82",Bank Transfer,Pending,Valid Format,"GHS 6,000.00",-GHS 243.18,Underpaid
+TXN10241,Linda Taylor,linda.taylor27@gmail.com,03/02/2024,Tema,Monitor,Electronics,3,GHS 650.00,"GHS 2,203.69",Cash,Completed,Valid Format,"GHS 1,950.00",GHS 253.69,Overpaid
+TXN10242,Sarah Wilson,sarah.wilson5@gmail.com,13/03/2025,East Legon,Office Chair,Office Supplies,4,GHS 120.00,GHS 446.64,Card,Completed,Valid Format,GHS 480.00,-GHS 33.36,Underpaid
+TXN10243,Esther Wilson,esther.wilson91@outlook.com,30/09/2025,Tema,Office Chair,Office Supplies,5,"GHS 4,200.00","GHS 21,506.08",Mobile Money,,Valid Format,"GHS 21,000.00",GHS 506.08,Overpaid
+TXN10244,Kofi Johnson,kofi.johnson27@example.com,12/01/2024,Accra,Keyboard,Accessories,3,GHS 75.00,GHS 219.81,Mobile Money,Cancelled,Example Email,GHS 225.00,-GHS 5.19,Underpaid
+TXN10245,Michael Taylor,michael.taylor44@example.com,04/10/2025,Accra,Monitor,Electronics,5,GHS 650.00,"GHS 3,300.76",Card,Pending,Example Email,"GHS 3,250.00",GHS 50.76,Overpaid
+TXN10246,Efua Darko,efua.darko88@outlook.com,14/10/2024,Tema,Monitor,Electronics,4,"GHS 2,500.00","GHS 11,106.01",Mobile Money,Cancelled,Valid Format,"GHS 10,000.00","GHS 1,106.01",Overpaid
+TXN10247,Mary Wilson,mary.wilson31@outlook.com,24/04/2024,Kumasi,Keyboard,Accessories,2,GHS 75.00,GHS 151.64,Mobile Money,Cancelled,Valid Format,GHS 150.00,GHS 1.64,Overpaid
+TXN10248,Kofi Taylor,kofi.taylor67@yahoo.com,28/04/2024,Accra,Monitor,Electronics,1,"GHS 4,200.00","GHS 4,695.47",Mobile Money,Completed,Valid Format,"GHS 4,200.00",GHS 495.47,Overpaid
+TXN10249,Michael Asante,michael.asante25@outlook.com,01/06/2024,Tamale,Monitor,Electronics,1,"GHS 4,200.00","GHS 4,367.61",Mobile Money,Pending,Valid Format,"GHS 4,200.00",GHS 167.61,Overpaid
+TXN10250,Akosua Agyeman,akosua.agyeman79@outlook.com,21/02/2024,Accra,Tablet,Electronics,1,GHS 900.00,GHS 898.18,Card,Cancelled,Valid Format,GHS 900.00,-GHS 1.82,Underpaid
