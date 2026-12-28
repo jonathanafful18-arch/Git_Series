@@ -202,3 +202,6 @@ FROM cleaned_retail_sales;
 
 SELECT Transaction_ID
 FROM cleaned_retail_sales;
+
+-- this is change for practice
+SELECT Order_Status_Clean FROM cleaned_retail_sales;
